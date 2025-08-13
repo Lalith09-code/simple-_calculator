@@ -1,0 +1,15 @@
+a = float(input("enter first number: "))
+op = input("enter operator(+,-,*,/): ")
+b = float(input("enter secound nnumber: "))
+
+if op == "+":
+  print("answer: ",a+b);
+if op == "-":
+  print("answer: ",a-b);
+if op =="*":
+  print("answer: ",a*b)
+if op =="/":
+  if b != 0:
+    print("answer: ",a/b)
+  else:
+    print("invalid number")
